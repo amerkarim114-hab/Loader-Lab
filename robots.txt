@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://loader-lab.vercel.app/sitemap.xml
+Sitemap: https://loader-lab-sable.vercel.app/sitemap.xml
